@@ -5,7 +5,6 @@ title: cv
 nav: true
 nav_order: 3
 cv_pdf: Choi_CV.pdf
-description: "Ja Young Choi"
 toc:
   sidebar: left
 ---
